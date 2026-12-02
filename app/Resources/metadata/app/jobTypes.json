@@ -1,10 +1,4 @@
 {
-  "ImportTypeHttpJobCreator": {
-    "scheduledJob": false,
-    "handler": "\\ImportHttp\\Jobs\\ImportTypeHttpJobCreator"
-  },
-  "ImportTypeHttp": {
-    "scheduledJob": false,
-    "handler": "\\ImportHttp\\Jobs\\ImportTypeHttp"
-  }
+  "ImportTypeHttpJobCreator": "\\ImportHttp\\Jobs\\ImportTypeHttpJobCreator",
+  "ImportTypeHttp": "\\ImportHttp\\Jobs\\ImportTypeHttp"
 }
