@@ -1,4 +1,0 @@
-{
-  "ImportTypeHttpJobCreator": "\\ImportHttp\\Jobs\\ImportTypeHttpJobCreator",
-  "ImportTypeHttp": "\\ImportHttp\\Jobs\\ImportTypeHttp"
-}
