@@ -3,7 +3,7 @@
   "default": "",
   "require": {
     "atrocore/core": "^3.0.17",
-    "atrocore/import": "^2.0.1"
+    "atrocore/import": "^2.0.2"
   },
   "autoload": {
     "psr-4": {
