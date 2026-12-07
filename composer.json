@@ -16,7 +16,7 @@
       "default": "Import: HTTP Request"
     },
     "description": {
-      "default": "This module allows you to import any structured data manually or automatically via HTTP request. Any REST/SOAP API calls can be executed. Use this module for seamless system integration."
+      "default": "This module is empty. Its functions, the import via HTTP request, are part of the Import module."
     }
   }
 }
